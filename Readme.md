@@ -34,3 +34,7 @@ This repository documents my practical learning and troubleshooting exercises as
 
 \- Cybersecurity fundamentals
 
+1. Today I started learning about Git and GitHub
+
+
+
